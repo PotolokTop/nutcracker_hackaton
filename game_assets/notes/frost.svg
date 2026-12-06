@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="snowbank" x1="0%" y1="0%" x2="45%" y2="100%">
+      <stop stop-color="#ffffff"/><stop offset=".54" stop-color="#eef5fc"/>
+      <stop offset=".82" stop-color="#cad9e9"/><stop offset="1" stop-color="#94a7bf"/>
+    </linearGradient>
+  </defs>
+  <!-- The rolled underside and a stepped shaft give the heap an arrow silhouette. -->
+  <path d="M55 10Q60 2 66 10L86 32Q92 34 94 40L108 53Q115 59 111 66Q108 72 100 72L81 71L81 91Q83 99 78 104Q76 112 66 112L49 111Q38 110 38 101Q34 97 37 89L38 71L21 72Q10 74 8 65Q4 58 12 52L29 34Q30 28 37 25Z"
+        fill="url(#snowbank)" stroke="#28364d" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M10 60Q17 67 27 63Q35 64 42 59Q44 69 40 77L40 70Q31 72 23 70Q12 73 10 65ZM79 60Q88 64 95 61Q105 64 110 56Q114 68 102 69L80 67ZM40 94Q47 101 57 99Q68 104 78 95Q78 109 66 109L49 108Q42 108 40 102Z"
+        fill="#748ca7" opacity=".47"/>
+</svg>
